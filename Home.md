@@ -1,4 +1,4 @@
-# Welcome to the UFS Medium Range Weather Application!
+# Welcome to the UFS Medium Range Weather Application wiki!
 
 The Medium Range Weather Application (just Weather, for short) is focused on atmospheric behavior out to about two weeks.
 
