@@ -1,3 +1,3 @@
 **[[Home]]**
 
-**[[MR-Weather-App-Compiler-and-Platform-Support]]**
+**[[MR Weather App Compiler and Platform Support]]**
