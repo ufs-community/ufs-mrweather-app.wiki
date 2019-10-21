@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**[[MR Weather App Compiler and Platform Support]]**
+**[[MR Weather App Platform and Compiler Support]]**
 
 ---
 **Wiki Quick Links**
