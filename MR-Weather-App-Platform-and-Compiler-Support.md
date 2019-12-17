@@ -1,3 +1,3 @@
 The compiler and platform support policy for the medium-range weather app follows the general principles outlined in [UFS platform and compiler support policy](https://github.com/ufs-community/ufs/wiki/UFS-Platform-and-Compiler-Support).
 
-Currently, the policy has been implemented for a single component of the medium-range weather app, the UFS weather model. That policy can be seen [here](https://github.com/ufs-community/ufs-weather-model/wiki/Compiler-and-Platform-Support).
+Currently, the policy has been implemented for a single component of the medium-range weather app, the UFS weather model. That policy can be seen [here](https://github.com/ufs-community/ufs-weather-model/wiki/Platform-and-Compiler-Support).
