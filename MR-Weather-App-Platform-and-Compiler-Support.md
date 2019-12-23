@@ -4,6 +4,8 @@ Currently, the policy has been implemented for a single component of the medium-
 
 ### Working document on platform and compiler support for the medium-range weather app public release in early 2020 (wishlist)
 
+Note: "maintained by" in this context means that the code has been tested prior to the release and patches will be provided if needed in case of system upgrades.
+
 **Specific platforms and compiler/software stacks**
 
 Platform             | Compiler/software stack                      | Maintained by
