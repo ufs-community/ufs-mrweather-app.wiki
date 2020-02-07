@@ -1,4 +1,21 @@
 **[[Home]]**
+**[[Home]]**
+
+**[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
+
+**[[Getting Started]]**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[1. Download the Source Code|Getting-Started#1-download-the-model-source-code]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[2. Compile the Model|Getting Started#2-compile-the-model]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[3. Download a Test Case|Getting Started#3-download-a-test-case]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[4. Run the Test Case|Getting Started#4-run-the-test-case]]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[[5. Check Your Results|Getting Started#5-check-your-results]]<br>
+
+**[[Graduate Student Test: Hurricane Dorian]]**
+
+**[[Developer Information]]**
+* [[Announcements|Developer Information#Announcements]]
+* [[Commit Queue]]
+* [[Monthly Commit Summaries]]
 
 **[[MR Weather App Platform and Compiler Support]]**
 
