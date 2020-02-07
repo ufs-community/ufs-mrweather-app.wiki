@@ -15,7 +15,7 @@ https://ufs-mrapp.readthedocs.io/en/latest/
 | You can also get help through a community forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="240" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74004396-e1943380-4932-11ea-92e6-9abc50bd77de.png"></a> |
 | :--- | :--- |
 
-## Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
+### Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
 ```
 % git clone https://github.com/ufs-community/ufs-weather-model
 % cd ufs-weather-model
