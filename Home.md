@@ -14,6 +14,15 @@ The UFS Medium-Range Weather Application has basic information about this code, 
 The latest draft is here:<br>
 https://ufs-mrapp.readthedocs.io/en/latest/
 
+| You can also get help through a community forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="180" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74002298-0d5feb00-492c-11ea-94c7-389c966c2f64.png"></a> |
+| :--- | :--- |
 
+## Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
+```
+% git clone https://github.com/ufs-community/ufs-weather-model
+% cd ufs-weather-model
+% git checkout develop (or tags)
+% git submodule update --init --recursive
+```
 
 
