@@ -14,8 +14,6 @@
 
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
-* [[Commit Queue]]
-* [[Monthly Commit Summaries]]
 
 **[[MR Weather App Platform and Compiler Support]]**
 
