@@ -12,7 +12,7 @@ The UFS Medium-Range Weather Application has basic information about this code, 
 The latest draft is here:<br>
 https://ufs-mrapp.readthedocs.io/en/latest/
 
-| You can also get help through a community forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="194" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74004396-e1943380-4932-11ea-92e6-9abc50bd77de.png"></a> |
+| You can also get help through a community forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="220" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74004396-e1943380-4932-11ea-92e6-9abc50bd77de.png"></a> |
 | :--- | :--- |
 
 ## Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
