@@ -17,10 +17,10 @@ https://ufs-mrapp.readthedocs.io/en/latest/
 
 ### Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
 ```
-% git clone https://github.com/ufs-community/ufs-weather-model
-% cd ufs-weather-model
+% git clone https://github.com/ufs-community/ufs-mrweather-app
+% cd ufs-mrweather-app
 % git checkout develop (or tags)
-% git submodule update --init --recursive
+% ./manage_externals/checkout_externals
 ```
 
 
