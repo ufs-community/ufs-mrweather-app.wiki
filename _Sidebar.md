@@ -28,3 +28,6 @@ _Models_
 * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
 * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
 * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
+
+_Utilities_
+* [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] (builds UFS library dependencies)
