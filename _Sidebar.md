@@ -14,7 +14,7 @@
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
 
-**[[MR Weather App Platform and Compiler Support]]**
+**[[Regression Test Policy for MR Weather App Platforms and Compilers]]**
 
 ---
 **Wiki Links**
