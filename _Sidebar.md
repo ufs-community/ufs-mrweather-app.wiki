@@ -14,6 +14,8 @@
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
 
+**[[Pre-Configured and Supported Platforms|https://github.com/ufs-community/ufs/wiki/Pre-Configured-and-Supported-Platforms]]**
+
 **[[Regression Test Policy for MR Weather App Platforms and Compilers]]**
 
 ---
