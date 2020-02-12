@@ -12,8 +12,9 @@ The UFS Medium-Range Weather Application User's Guide has basic information abou
 The latest draft is here:<br>
 https://ufs-mrapp.readthedocs.io/en/latest/
 
-| You can also get help through a community forum.<br> (Link coming soon!) | <a href="http://ufscommunity.org"><img width="240" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74004396-e1943380-4932-11ea-92e6-9abc50bd77de.png"></a> |
-| :--- | :--- |
+You can also get expert help through a community forum.
+
+<a href="https://forums.ufscommunity.org/forum/medium-range-weather-application"><img width="700" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74349054-e876d800-4d70-11ea-96cf-11c61047eaa5.png"></a>
 
 ### Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
 ```
