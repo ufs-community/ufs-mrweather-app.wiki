@@ -1,4 +1,4 @@
-The regression test policy for the medium-range weather app follows the general principles outlined in the [Regression Test Policy for UFS platforms and compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers).
+The Regression Test Policy for the Medium-Range Weather App follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers).
 
 Currently, the policy has been implemented for a single component of the medium-range weather app, the UFS weather model. That policy can be seen [here](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers).
 
