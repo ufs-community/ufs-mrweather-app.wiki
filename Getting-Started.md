@@ -48,8 +48,8 @@ Now you can build:
 $ ./case.build
 ```
 
-## 4. Run the Test Case
+## 3. Run the Test Case
 
 
     
-## 5. Check Your Results
+## 4. Check Your Results
