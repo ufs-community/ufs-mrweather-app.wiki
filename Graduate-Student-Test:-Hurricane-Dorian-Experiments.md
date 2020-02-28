@@ -31,7 +31,7 @@ ccn_o = 300.
 
 ## Compare outputs
 
-Describe which scripts to use, get outputs.
+Describe which scripts to use, show at least a few of the results. 
 
 
 
