@@ -72,6 +72,7 @@ $ ./case.submit
 ## 4. Check Your Results
 
 To find your results:
+
 To plot your results:
 
 Compare your results with the following plots:
