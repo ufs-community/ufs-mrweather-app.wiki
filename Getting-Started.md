@@ -35,7 +35,7 @@ $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --wor
 
 The compset setting specifies the choice of atmospheric physics package. The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
-Now you will create the scripts needed to run the model, and also the model namelist files:
+Next you will create the scripts needed to run the model, and also the model namelist files:
 
 ```
 $ cd DORIAN_96_GFSv15p2
