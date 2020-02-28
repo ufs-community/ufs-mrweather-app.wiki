@@ -1,29 +1,49 @@
-The instructions on this page will enable you to build and run a simulation with initial conditions from Hurricane Dorian, on August 29, 2019. The simulation runs for 2 days. More detailed and general instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html).
+The instructions on this page will enable you to build and run a simulation with initial conditions from Hurricane Dorian, on August 29, 2019. The simulation is configured for a C96 (~100km) resolution and runs for 2 days. The code base includes [the UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki), with pre- and post-processing, running in the Common Infrastructure for Modeling Earth (CIME) workflow.
+
+More detailed and general instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
 
 1. Download the Source Code
 
 To download the Medium-Range Weather Application, with externals pointing to its constituent components:
 
 ```
-git clone -b ufs-v1.0.0.alpha02 https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
+$ git clone -b ufs-v1.0.0.alpha02 https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
 cd my_ufs_sandbox
 ```
 
 Then, to get the components:
 
 ```
-./manage_externals/checkout_externals
+$ ./manage_externals/checkout_externals
 ```
  
 2. Compile the Application
 
-If you are running on a pre-configured platform, you should not need to build prerequisite libraries.
+[See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
 
+There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system. If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries required by the UFS Weather Model.
 
 3. Set Up a Test Case
 
+The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
+To create a case for this example, enter:
+
+```
+$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather
+```
+
+The compset setting reflects the choice of physics package. The choice of workflow does not include post-processing, which translates the outputs into the GRIB2 format.
     
+Now you will create the scripts needed to run the model:
+
+```
+$ cd DORIAN_96_GFSv15p2
+$ ./case.setup
+```
+
 4. Run the Test Case
+
+
     
 5. Check Your Results
