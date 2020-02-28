@@ -2,7 +2,7 @@ The instructions on this page will enable you to build and run a simulation with
 
 More detailed and general instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
 
-1. Download the Source Code
+## 1. Download the Source Code
 
 To download the Medium-Range Weather Application, with externals pointing to its constituent components:
 
@@ -17,13 +17,13 @@ Then, to get the components:
 $ ./manage_externals/checkout_externals
 ```
  
-2. Compile the Application
+## 2. Compile the Application
 
 [See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
 
 There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system. If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries required by the UFS Weather Model.
 
-3. Set Up a Test Case
+## 3. Set Up a Test Case
 
 The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
@@ -42,8 +42,8 @@ $ cd DORIAN_96_GFSv15p2
 $ ./case.setup
 ```
 
-4. Run the Test Case
+## 4. Run the Test Case
 
 
     
-5. Check Your Results
+## 5. Check Your Results
