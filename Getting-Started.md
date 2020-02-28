@@ -23,7 +23,7 @@ $ ./manage_externals/checkout_externals
 
 There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system. If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries required by the UFS Weather Model.
 
-## 3. Set Up a Test Case
+Once you have the prerequisite libraries built, you can set up a case directory.
 
 The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
@@ -33,13 +33,19 @@ To create a case for this example, enter:
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather
 ```
 
-The compset setting reflects the choice of physics package. The choice of workflow does not include post-processing, which translates the outputs into the GRIB2 format.
+The compset setting specifies the choice of atmospheric physics package. The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
-Now you will create the scripts needed to run the model:
+Now you will create the scripts needed to run the model, and also the model namelist files:
 
 ```
 $ cd DORIAN_96_GFSv15p2
 $ ./case.setup
+```
+
+Now you can build:
+
+```
+$ ./case.build
 ```
 
 ## 4. Run the Test Case
