@@ -8,7 +8,7 @@
 &nbsp;&nbsp;[[3. Run the Test Case|Getting Started#4-run-the-test-case]]<br>
 &nbsp;&nbsp;[[4. Check Your Results|Getting Started#5-check-your-results]]<br>
 
-**[[Graduate Student Test: Hurricane Dorian]]**
+**[[Graduate Student Test: Hurricane Dorian Experiments]]**
 
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
