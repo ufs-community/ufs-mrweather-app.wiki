@@ -10,9 +10,6 @@
 
 **[[Graduate Student Test: Hurricane Dorian Experiments]]**
 
-**[[Developer Information]]**
-* [[Announcements|Developer Information#Announcements]]
-
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
 **[[Regression Test Policy for MR Weather App Platforms and Compilers]]**
