@@ -63,6 +63,8 @@ $ ./xmlchange RUN_STARTDATE=YYYY-MM-DD
 $ ./xmlchange START_TOD=AS_SECOND
 ```
 
+TODO: PROB HAVE TO DOWNLOAD THE INPUT DATA AND SCRIPTS FOR THIS CASE.
+
 Now you can run:
 
 ```
@@ -70,6 +72,8 @@ $ ./case.submit
 ```
     
 ## 4. Check Your Results
+
+TODO: INSTRUCTIONS FOR HOW TO PLOT RESULTS.
 
 To find your results:
 
