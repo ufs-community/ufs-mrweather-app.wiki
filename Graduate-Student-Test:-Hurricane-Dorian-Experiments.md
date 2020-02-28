@@ -4,7 +4,7 @@ This test assesses how easy it is to access code, run with different resolutions
 
 ## Run the Control Case
 
-To begin, follow the instructions on the Getting Started page to run the Hurricane Dorian case at C96 resolution, with the GFSv15p2 physics, without the post-processor turned on, for two days.
+Follow the instructions on the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) page to run the Hurricane Dorian case at C96 resolution, with the GFSv15p2 physics, without the post-processor turned on, for two days.
 
 ## Run the Experiments
 
@@ -14,7 +14,7 @@ a. The Hurricane Dorian case at C192 resolution, with the GFSv15p2 physics - cal
 
 b. The Hurricane Dorian case at C96 resolution, with the GFSv16beta physics - call this case DORIAN_C96_GFSv16beta
 
-c. Finally, you will start with the DORIAN_C96_GFSv15p2 case and change the Cloud Condensation Nuclei concentration. This is a namelist parameter. <Need instructions for this.>
+c. Finally, you will start with the DORIAN_C96_GFSv15p2 case and change the Cloud Condensation Nuclei concentration. This is a namelist parameter. TODO: NEED INSTRUCTIONS FOR THIS.
 
 Change:
 
@@ -32,7 +32,7 @@ ccn_o = 300.
 
 ## Compare outputs
 
-Describe which scripts to use, show at least a few of the results. 
+Describe which scripts to use, show images for the results for comparison.  
 
 
 
