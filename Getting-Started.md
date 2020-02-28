@@ -50,6 +50,29 @@ $ ./case.build
 
 ## 3. Run the Test Case
 
+You'll need to modify the length of the run in `env_run.xml`. The default is 5 days. To set the run to 2 days:
 
+```
+$ ./xmlchange STOP_OPTION=nhours,STOP_N=48
+```
+
+You will also need to change the start date:
+
+```
+$ ./xmlchange RUN_STARTDATE=YYYY-MM-DD
+$ ./xmlchange START_TOD=AS_SECOND
+```
+
+Now you can run:
+
+```
+$ ./case.submit
+```
     
 ## 4. Check Your Results
+
+To find your results:
+To plot your results:
+
+Compare your results with the following plots:
+
