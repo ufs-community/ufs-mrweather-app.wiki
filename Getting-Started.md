@@ -8,12 +8,12 @@ To download the Medium-Range Weather Application, with externals pointing to its
 
 ```
 $ git clone -b ufs-v1.0.0.alpha02 https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
-cd my_ufs_sandbox
 ```
 
 Then, to get the components:
 
 ```
+$ cd my_ufs_sandbox
 $ ./manage_externals/checkout_externals
 ```
  
