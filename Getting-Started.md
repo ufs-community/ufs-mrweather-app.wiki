@@ -17,23 +17,42 @@ $ cd my_ufs_sandbox
 $ ./manage_externals/checkout_externals
 ```
  
-## 2. Compile the Application
+## 2. Prepare to Build
 
 [See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
 
-There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system. If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries required by the UFS Weather Model.
+There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system, and you should be able to skip ahead to the Create a Case step.
 
-Once you have the prerequisite libraries built, you can set up a case directory.
+If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building these libraries.
 
-The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
-
-To create a case for this example, enter:
+Once you have the prerequisite libraries built, you will need to set a few additional environment variables. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
 
 ```
+$ export NCEPLIBS_DIR=$HOME/NCEPLIBS-ufs-v1.0.0.beta02
+```
+
+You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations.
+
+```
+$ mkdir -p $HOME/scratch
+$ export UFS_SCRATCH=$HOME/scratch
+$ mkdir -p $HOME/input_data
+$ export UFS_INPUT=$HOME/input_data
+```
+
+
+## 3. Create a Case
+
+The next step is to set up a case. The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
+
+To create a case for this example:
+
+```
+$ cd my_ufs_sandbox/cime/scripts
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather
 ```
 
-The compset setting specifies the choice of atmospheric physics package. The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
+The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
 Next you will create the scripts needed to run the model, and also the model namelist files:
 
@@ -48,7 +67,7 @@ Now you can build:
 $ ./case.build
 ```
 
-## 3. Run the Test Case
+## 4. Run the Test Case
 
 You'll need to modify the length of the run in `env_run.xml`. The default is 5 days. To set the run to 2 days:
 
@@ -71,7 +90,7 @@ Now you can run:
 $ ./case.submit
 ```
     
-## 4. Check Your Results
+## 5. Check Your Results
 
 TODO: INSTRUCTIONS FOR HOW TO PLOT RESULTS.
 
