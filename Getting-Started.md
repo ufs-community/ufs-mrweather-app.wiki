@@ -21,14 +21,20 @@ $ ./manage_externals/checkout_externals
 
 [See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
 
-There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system, and you should be able to skip ahead to the Create a Case step.
+There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system, and there will be an input data directory with the sanmple data for this experiment all prepared. You can skip ahead to the Create a Case step.
 
-If you are not running on a pre-configured platform, you will need to build them. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building these libraries.
+If you are not running on a pre-configured platform, you will need to build the required libraries and download the data. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
 
 Once you have the prerequisite libraries built, you will need to set a few additional environment variables. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
 
 ```
 $ export NCEPLIBS_DIR=$HOME/NCEPLIBS-ufs-v1.0.0.beta02
+```
+
+To download the sample data:
+
+```
+$
 ```
 
 You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations.
