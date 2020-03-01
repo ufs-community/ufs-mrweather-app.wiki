@@ -42,7 +42,8 @@ $ export UFS_INPUT=$HOME/input_data
 
 Now download the sample data:
 ```
-
+$ cd $UFS_INPUT
+$ wget https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz
 ```
 
 ## 3. Create a Case
