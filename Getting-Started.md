@@ -51,10 +51,19 @@ $ export UFS_INPUT=$HOME/input_data
 
 The next step is to set up a case. The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
-To create a case for this example:
-
+First get into the scripts directory:
 ```
 $ cd my_ufs_sandbox/cime/scripts
+```
+
+If you are running on a pre-configured platform:
+```
+$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
+```
+
+
+If not, you'll need to set your input data location with an extra argument:
+```
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input_dir $UFS_INPUT 
 ```
 
