@@ -57,7 +57,7 @@ $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --wor
 
 If not, you'll need to set your input data location with a couple of extra arguments:
 ```
-$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input_dir $UFS_INPUT --machine linux
+$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input-dir $UFS_INPUT --machine linux
 ```
 
 The value of machine can be macos or linux. The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
