@@ -40,12 +40,6 @@ $ export UFS_SCRATCH=$HOME/scratch
 $ export UFS_INPUT=$HOME/input_data
 ```
 
-Now download the sample data:
-```
-$ cd $UFS_INPUT
-$ wget -r -np https://ftp.emc.ncep.noaa.gov/EIB/UFS/
-```
-
 ## 3. Create a Case
 
 The next step is to set up a case. The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
@@ -61,12 +55,12 @@ $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --wor
 ```
 
 
-If not, you'll need to set your input data location with an extra argument:
+If not, you'll need to set your input data location with a couple of extra arguments:
 ```
-$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input_dir $UFS_INPUT 
+$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input_dir $UFS_INPUT --machine linux
 ```
 
-The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
+The value of machine can be macos or linux. The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
 Next you will create the scripts needed to run the model, and also the model namelist files:
 
