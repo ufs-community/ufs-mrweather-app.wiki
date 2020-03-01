@@ -25,16 +25,10 @@ There are a number of prerequisite libraries that must be installed before build
 
 If you are not running on a pre-configured platform, you will need to build the required libraries and download the data. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
 
-Once you have the prerequisite libraries built, you will need to set a few additional environment variables. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
+Once you have the prerequisite libraries built, you need to set an environment variable that tells the workflow where to find them. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
 
 ```
 $ export NCEPLIBS_DIR=$HOME/NCEPLIBS-ufs-v1.0.0.beta02
-```
-
-To download the sample data:
-
-```
-$
 ```
 
 You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations.
@@ -46,6 +40,10 @@ $ export UFS_SCRATCH=$HOME/scratch
 $ export UFS_INPUT=$HOME/input_data
 ```
 
+Now download the sample data:
+```
+
+```
 
 ## 3. Create a Case
 
