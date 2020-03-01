@@ -35,8 +35,8 @@ You will also need to create directories for inputs and outputs. Feel free to pu
 
 ```
 $ mkdir -p $HOME/scratch
-$ export UFS_SCRATCH=$HOME/scratch
 $ mkdir -p $HOME/input_data
+$ export UFS_SCRATCH=$HOME/scratch
 $ export UFS_INPUT=$HOME/input_data
 ```
 
@@ -49,7 +49,7 @@ To create a case for this example:
 
 ```
 $ cd my_ufs_sandbox/cime/scripts
-$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather
+$ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input_dir $UFS_INPUT 
 ```
 
 The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
