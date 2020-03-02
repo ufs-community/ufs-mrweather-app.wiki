@@ -37,7 +37,7 @@ You will also need to create directories for inputs and outputs, typically in a 
 $ mkdir -p $SCRATCH/my_scratch
 $ mkdir -p $SCRATCH/inputs/ufs_inputdata
 $ export UFS_SCRATCH=$SCRATCH/my_scratch
-$ export UFS_INPUT=$SCRATCH/inputs/ufs_inputdata
+$ export UFS_INPUT=$SCRATCH/inputs
 ```
 
 Finally, set your project ID.
