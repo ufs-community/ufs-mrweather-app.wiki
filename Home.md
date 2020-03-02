@@ -10,7 +10,7 @@ https://github.com/ufs-community/ufs-weather-model/wiki
 ## Documentation and User Support
 The UFS Medium-Range Weather Application User's Guide has basic information about this code, along with instructions for operating it.
 The latest draft is here:<br>
-https://ufs-mrapp.readthedocs.io/en/latest/
+https://ufs-mrweather-app.readthedocs.io/en/latest/
 
 You can also get expert help through a community forum.
 
