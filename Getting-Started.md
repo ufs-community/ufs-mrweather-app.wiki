@@ -49,7 +49,7 @@ $ export PROJECT=[Project ID]
 
 The next step is to set up a case. The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
-First get into the scripts directory:
+First change into the scripts directory:
 ```
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
