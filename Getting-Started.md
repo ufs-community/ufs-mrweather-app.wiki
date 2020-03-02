@@ -4,7 +4,7 @@ More detailed and general instructions are available in the [Medium-Range Weathe
 
 ## 1. Download the Source Code
 
-To download the Medium-Range Weather Application, with externals pointing to its constituent components:
+To download the Medium-Range Weather Application, with externals pointing to its constituent components, go to your $HOME directory and enter:
 
 ```
 $ git clone https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
@@ -51,7 +51,7 @@ The next step is to set up a case. The create_newcase command creates a case dir
 
 First get into the scripts directory:
 ```
-$ cd my_ufs_sandbox/cime/scripts
+$ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
 
 If you are running on a pre-configured platform:
