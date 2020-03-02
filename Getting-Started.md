@@ -35,10 +35,11 @@ You will also need to create directories for inputs and outputs. Feel free to pu
 
 ```
 $ mkdir -p $HOME/scratch
-$ mkdir -p $HOME/input_data
+$ mkdir -p $HOME/inputs/input_data
 $ export UFS_SCRATCH=$HOME/scratch
-$ export UFS_INPUT=$HOME/input_data
+$ export UFS_INPUT=$HOME/inputs
 ```
+
 
 ## 3. Create a Case
 
