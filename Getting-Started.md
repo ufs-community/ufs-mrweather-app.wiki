@@ -31,13 +31,13 @@ Once you have the prerequisite libraries built, you need to set an environment v
 $ export NCEPLIBS_DIR=$WORK/NCEPLIBS-ufs-v1.0.0.beta04
 ```
 
-You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-director called input_data.
+You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata.
 
 ```
-$ mkdir -p $HOME/scratch
-$ mkdir -p $HOME/inputs/ufs_inputdata
-$ export UFS_SCRATCH=$HOME/scratch
-$ export UFS_INPUT=$HOME/inputs
+$ mkdir -p $SCRATCH/my_scratch
+$ mkdir -p $SCRATCH/inputs/ufs_inputdata
+$ export UFS_SCRATCH=$SCRATCH/my_scratch
+$ export UFS_INPUT=$SCRATCH/inputs/ufs_inputdata
 ```
 
 Finally, set your project ID.
@@ -76,20 +76,13 @@ $ ./case.build
 
 ## 4. Run the Test Case
 
-You'll need to modify the length of the run in `env_run.xml`. The default is 5 days. To set the run to 2 days:
+You'll need to modify the length of the run in `env_run.xml`. The default is 5 days. To set the run to 48 hours:
 
 ```
 $ ./xmlchange STOP_OPTION=nhours,STOP_N=48
 ```
 
-You will also need to change the start date:
-
-```
-$ ./xmlchange RUN_STARTDATE=YYYY-MM-DD
-$ ./xmlchange START_TOD=AS_SECOND
-```
-
-TODO: PROB HAVE TO DOWNLOAD THE INPUT DATA AND SCRIPTS FOR THIS CASE.
+The default start date is the start date for this Dorian example, so you don't need to adjust it.
 
 Now you can run:
 
