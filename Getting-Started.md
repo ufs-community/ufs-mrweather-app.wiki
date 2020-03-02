@@ -42,7 +42,7 @@ $ export UFS_INPUT=$HOME/inputs
 
 Finally, set your project ID.
 ```
-$export PROJECT=[Project ID]
+$ export PROJECT=[Project ID]
 ```
 
 ## 3. Create a Case
