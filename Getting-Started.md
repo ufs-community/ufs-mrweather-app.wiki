@@ -7,7 +7,7 @@ More detailed and general instructions are available in the [Medium-Range Weathe
 To download the Medium-Range Weather Application, with externals pointing to its constituent components:
 
 ```
-$ git clone -b ufs-v1.0.0.alpha02 https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
+$ git clone https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
 ```
 
 Then, to get the components:
@@ -28,10 +28,10 @@ If you are not running on a pre-configured platform, you will need to build the 
 Once you have the prerequisite libraries built, you need to set an environment variable that tells the workflow where to find them. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
 
 ```
-$ export NCEPLIBS_DIR=$HOME/NCEPLIBS-ufs-v1.0.0.beta02
+$ export NCEPLIBS_DIR=$WORK/NCEPLIBS-ufs-v1.0.0.beta02
 ```
 
-You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations.
+You will also need to create directories for inputs and outputs. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-director called input_data.
 
 ```
 $ mkdir -p $HOME/scratch
@@ -40,6 +40,10 @@ $ export UFS_SCRATCH=$HOME/scratch
 $ export UFS_INPUT=$HOME/inputs
 ```
 
+Finally, set your project ID.
+```
+$export PROJECT=[Project ID]
+```
 
 ## 3. Create a Case
 
@@ -61,7 +65,7 @@ If not, you'll need to set your input data location with a couple of extra argum
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather --input-dir $UFS_INPUT
 ```
 
-The value of machine can be macos or linux. The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
+The compset setting specifies the choice of atmospheric physics package (read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrapp.readthedocs.io/en/latest/index.html)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
 Next you will create the scripts needed to run the model, and also the model namelist files:
 
