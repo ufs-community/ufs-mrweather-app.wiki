@@ -28,15 +28,14 @@ If you are not running on a pre-configured platform, you will need to build the 
 Once you have the prerequisite libraries built, you need to set an environment variable that tells the workflow where to find them. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
 
 ```
-$ export NCEPLIBS_DIR=$WORK/NCEPLIBS-ufs-v1.0.0.beta04
+$ export NCEPLIBS_DIR=$WORK/NCEPLIBS-ufs-v1.0.0.beta04 (should not have to do)
 ```
 
 You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata.
 
 ```
-$ mkdir -p $SCRATCH/my_scratch
 $ mkdir -p $SCRATCH/inputs/ufs_inputdata
-$ export UFS_SCRATCH=$SCRATCH/my_scratch
+$ export UFS_SCRATCH=$SCRATCH
 $ export UFS_INPUT=$SCRATCH/inputs
 ```
 
