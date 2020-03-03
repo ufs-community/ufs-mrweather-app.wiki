@@ -16,6 +16,11 @@ Then, to get the components:
 $ cd my_ufs_sandbox
 $ ./manage_externals/checkout_externals
 ```
+
+Finally, set the project ID.
+```
+$ export PROJECT=[Project ID]
+```
  
 ## 2. Prepare to Build
 
@@ -25,23 +30,18 @@ There are a number of prerequisite libraries that must be installed before build
 
 If you are not running on a pre-configured platform, you will need to build the required libraries and download the data. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
 
-Once you have the prerequisite libraries built, you need to set an environment variable that tells the workflow where to find them. If you followed the NCEPLIBS-external instructions page, the directory with required libraries should be:
+Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.0.0.beta04`. You can check this:
 
-```
-$ export NCEPLIBS_DIR=$WORK/NCEPLIBS-ufs-v1.0.0.beta04 (should not have to do)
-```
+`
+$ printenv NCEPLIBS_DIR
+`
 
 You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata.
 
 ```
-$ mkdir -p $SCRATCH/inputs/ufs_inputdata
 $ export UFS_SCRATCH=$SCRATCH
+$ mkdir -p $SCRATCH/inputs/ufs_inputdata
 $ export UFS_INPUT=$SCRATCH/inputs
-```
-
-Finally, set your project ID.
-```
-$ export PROJECT=[Project ID]
 ```
 
 ## 3. Create a Case
