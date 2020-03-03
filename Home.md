@@ -1,5 +1,7 @@
 # Welcome to the UFS Medium-Range Weather Application wiki!
 
+If you are looking for the first UFS code release (the Medium-Range Weather Application 1.0) you are in the right place.
+
 This repository contains the model code and external links needed to build the UFS Medium-Range Weather Application, which  focuses on atmospheric behavior out to about two weeks. This application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) section that leads you through a quick example. It also includes a [Graduate Student Test](https://github.com/ufs-community/ufs-mrweather-app/wiki/Graduate-Student-Test%3A-Hurricane-Dorian-Experiments) based on that example. The Graduate Student Test is a way for students, postdocs and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
