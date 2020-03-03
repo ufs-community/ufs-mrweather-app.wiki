@@ -5,8 +5,6 @@ This repository contains the model code and external links needed to build the U
 The forecast model used in this application is the UFS Weather Model:<br> 
 https://github.com/ufs-community/ufs-weather-model/wiki
 
-**This repository is not yet ready for general use, and the wiki is a work in progress. Information here may be incorrect or incomplete.**
-
 ## Documentation and User Support
 The UFS Medium-Range Weather Application User's Guide has basic information about this code, along with instructions for operating it.
 The latest draft is here:<br>
