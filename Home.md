@@ -1,6 +1,6 @@
 # Welcome to the UFS Medium-Range Weather Application wiki!
 
-If you are looking for the first UFS application release (the Medium-Range Weather Application 1.0) you are in the right place.
+If you are looking for the first UFS application release (the Medium-Range Weather Application 1.0) you are in the right place. See the [All Releases](https://github.com/ufs-community/ufs-mrweather-app/wiki/All-Releases%3A-Release-Notes-and-Known-Bugs) page for release notes and known bugs.
 
 This repository contains the model code and external links needed to build the UFS Medium-Range Weather Application, which  focuses on atmospheric behavior out to about two weeks. This application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 
