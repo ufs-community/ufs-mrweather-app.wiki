@@ -1,1 +1,4 @@
-# Announcements
+## Announcements
+
+* Code Release: The first UFS application was released on March 11, 2020! The UFS Medium-Range Weather Application 1.0 targets predictions of global atmospheric behavior out to about two weeks. It includes a prognostic atmospheric model, pre- and post-processing, and a community workflow that greatly simplifies building and running the code. The release is distributed through GitHub and is designed to be a prediction system that the research community can run and improve. The release team was led by NOAA and NCAR partners and involved dozens of contributors from a diverse set of organizations. 
+_Posted 3/11/2020_
