@@ -1,5 +1,5 @@
 ## 3/11/2020: Medium-Range Weather Application 1.0 
-** Documentation
+**Documentation:** 
 * Users Guide 
 
 **Release Notes:**
