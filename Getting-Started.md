@@ -83,6 +83,13 @@ You'll need to modify the length of the run in `env_run.xml`. The default is 5 d
 $ ./xmlchange STOP_OPTION=nhours,STOP_N=48
 ```
 
+Since this is a fairly short, low-resolution run, the time requested can be reduced to 45 minutes.
+
+```
+$ ./xmlchange JOB_WALLCLOCK_TIME=00:45:00
+$ ./xmlchange USER_REQUESTED_WALLTIME=00:45:00
+```
+
 The default start date is the start date for this Dorian example, so you don't need to adjust it.
 
 Now you can run:
