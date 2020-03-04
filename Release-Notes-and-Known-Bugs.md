@@ -1,7 +1,15 @@
 There are two kinds of deliveries in UFS: deliveries to the community and deliveries to operations. The table below shows where to find information for both.
 
-| Type of Release| Name/Version/Tag    | Date    | Release Notes              | Known Bugs |
-| :---           | :---                | :---    | :---                       | :---       |
-| Community      | MR Weather App 1.0  | 3/11/20 | - Supported resolutions are C96, C192, etc.| - Known bug 1  |
+## Medium-Range Weather Application 1.0
+March 11, 2020
+
+### Release Notes:
+* Supported resolutions are C96, C192, etc.<br>
+* Supported physics options are  etc.        |
+
+### Known Bugs: 
+* Known bug 1
+
+
 
 
