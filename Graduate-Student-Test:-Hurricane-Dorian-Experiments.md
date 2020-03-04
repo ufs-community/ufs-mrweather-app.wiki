@@ -12,11 +12,13 @@ Use the Medium-Range Weather Application User's Guide Workflow Quick Start secti
 
 a. The Hurricane Dorian case at C192 resolution, with the GFSv15p2 physics - call this case DORIAN_C192_GFSv15p2 
 
-b. The Hurricane Dorian case at C96 resolution, with the GFSv16beta physics - call this case DORIAN_C96_GFSv16beta
+From the scripts dir, create newcase again, setup, build.
 
 Use the Medium-Range Weather Application User's Guide FAQ section to figure out how to change a name list parameter.
 
 c. Start with the DORIAN_C96_GFSv15p2 case and change the Cloud Condensation Nuclei concentration namelist parameter.
+
+Edit user_nl_ufsatm.txt
 
 Change:
 
