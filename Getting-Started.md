@@ -4,7 +4,7 @@ More detailed and general instructions are available in the [Medium-Range Weathe
 
 The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directories on your system.
 
-## 1. Download the Source Code
+## 1. Download the Code
 
 To download the Medium-Range Weather Application, with externals pointing to its constituent components, go to your $HOME directory and enter:
 
