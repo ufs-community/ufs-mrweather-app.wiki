@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[[Release Notes and Known Bugs]]**
-
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
 **[[Getting Started]]**<br>
@@ -11,6 +9,8 @@
 &nbsp;&nbsp;[[4. Check Your Results|Getting Started#5-check-your-results]]<br>
 
 **[[Graduate Student Test: Hurricane Dorian Experiments]]**
+
+**[[Developer Information]]
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
