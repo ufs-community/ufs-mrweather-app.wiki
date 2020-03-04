@@ -11,7 +11,8 @@
 **[[Graduate Student Test: Hurricane Dorian Experiments]]**
 
 **[[Developer Information]]**
-* [[Developer Information|Release-Notes-and-Known-Bugs]]
+* [[Announcements|Developer Information#Announcements]]
+* [[Release Notes and Known Bugs]]
 
 **[[Supported Platforms and Compilers|https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers]]**
 
