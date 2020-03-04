@@ -18,7 +18,12 @@ Use the Medium-Range Weather Application User's Guide FAQ section to figure out 
 
 c. Start with the DORIAN_C96_GFSv15p2 case and change the Cloud Condensation Nuclei concentration namelist parameter.
 
-Edit user_nl_ufsatm.txt
+Edit user_nl_ufsatm
+ccn_l = 900.
+ccn_o = 300.
+Add at the end of the file
+
+Then do preview_namelists to be sure and check input.nml uder the run directory.
 
 Change:
 
