@@ -3,10 +3,11 @@
 **[[Creating a GitHub Account for Development Work|https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work]]**
 
 **[[Getting Started]]**<br>
-&nbsp;&nbsp;[[1. Download the Source Code|Getting-Started#1-download-the-model-source-code]]<br>
-&nbsp;&nbsp;[[2. Compile the Application|Getting Started#2-compile-the-application]]<br>
-&nbsp;&nbsp;[[3. Run the Test Case|Getting Started#4-run-the-test-case]]<br>
-&nbsp;&nbsp;[[4. Check Your Results|Getting Started#5-check-your-results]]<br>
+&nbsp;&nbsp;[[1 Download the Code|Getting-Started#1-download-the-code]]<br>
+&nbsp;&nbsp;[[2 Prepare to Build|Getting Started#2-prepare-to-build]]<br>
+&nbsp;&nbsp;[[3 Create a Case|Getting Started#3-create-a-case]]<br>
+&nbsp;&nbsp;[[4 Run the Test Case|Getting Started#4-run-the-test-case]]<br>
+&nbsp;&nbsp;[[5 Check Your Results|Getting Started#5-check-your-results]]<br>
 
 **[[Graduate Student Test: Hurricane Dorian Experiments]]**
 
