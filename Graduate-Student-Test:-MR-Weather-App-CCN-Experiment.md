@@ -33,7 +33,7 @@ You will change the values through the workflow:
 $ cd $HOME/my_ufs_sandbox/cime/scripts/DORIAN_C96_GFSv15p2_EXP
 ```
 
-Use your favorite editor to append the following to the entries in `user_nl_ufsatm`
+Use your editor to append the following to the entries in the file `user_nl_ufsatm`
 
 ```
 ccn_l = 900.
