@@ -42,8 +42,20 @@ ccn_o = 300.
 
 Next you will build the case:
 
+```
 $ ./case.build
+```
 
+Once that completes, change the run duration to 48 hours and reduce the time request. Then submit the case.
+
+```
+$ ./xmlchange STOP_OPTION=nhours,STOP_N=48
+$ ./xmlchange JOB_WALLCLOCK_TIME=00:45:00
+$ ./xmlchange USER_REQUESTED_WALLTIME=00:45:00
+$ ./case.submit
+```
+
+Once again, you should see te output files shown in Getting Started in the case run directory for the experiment.
 
 ## Compare outputs
 
