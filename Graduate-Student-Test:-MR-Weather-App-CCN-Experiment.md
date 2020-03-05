@@ -1,39 +1,31 @@
 ## Test Description
 
-This test assesses how easy it is to access code, run with different resolutions, atmospheric physics packages, and a different physics parameter, and then visually compare the results of these. The test case is a hurricane Dorian simulation using the UFS Medium-Range Weather Application. It is an example of a code usability evaluation following the "[graduate student test](https://ufscommunity.org/#/science/gst)" protocol developed for the [Unified Forecast System (UFS)](https://ufscommunity.org/index.html).
+This test assesses how easy it is to access and run a UFS code, modify a physics parameter, re-run the code and then compare results. The test case is a hurricane Dorian simulation using the UFS Medium-Range Weather Application. It is an example of a code usability evaluation following the "[graduate student test](https://ufscommunity.org/#/science/gst)" protocol developed for the [Unified Forecast System (UFS)](https://ufscommunity.org/index.html).
 
 ## Run the Control Case
 
 Follow the instructions on the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) page to run the Hurricane Dorian case at C96 resolution, with the GFSv15p2 physics, without the post-processor turned on, for two days.
 
-## Run the Experiments
+## Run the Experiment
 
-Use the Medium-Range Weather Application User's Guide Workflow Quick Start section to figure out how to set up the following two additional cases, also running for 2 days:
+You will need to create another case directory for the experiment, and setup and build the new case.
 
-a. The Hurricane Dorian case at C192 resolution, with the GFSv15p2 physics - call this case DORIAN_C192_GFSv15p2 
+```
+$ cd $HOME/my_ufs_sandbox/cime/scripts
+$ ./create_newcase --case DORIAN_C96_GFSv15p2_EXP --compset GFSv15p2 --res C96 --workflow ufs-mrweather
+$ ./case.setup
+$ ./case.build
+```
 
-From the scripts dir, create newcase again, setup, build.
+Look at the values of ccn_l and ccn_o using preview_namelists - check the input.nml file.
 
-Use the Medium-Range Weather Application User's Guide FAQ section to figure out how to change a name list parameter.
-
-c. Start with the DORIAN_C96_GFSv15p2 case and change the Cloud Condensation Nuclei concentration namelist parameter.
-
-Edit user_nl_ufsatm
-ccn_l = 900.
-ccn_o = 300.
-Add at the end of the file
-
-Then do preview_namelists to be sure and check input.nml uder the run directory.
-
-Change:
-
+You should see:
 ```
 ccn_l = 300.
 ccn_o = 100.
 ```
 
-to:
-
+Open the file user_nl_ufsatm, and add the following lines:
 ```
 ccn_l = 900.
 ccn_o = 300.
