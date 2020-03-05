@@ -27,7 +27,7 @@ At this point, you can see the current values for CCN (`ccn_o = 100` and `ccn_l 
 $ more $SCRATCH/DORIAN_C96_GFSv15p2_EXP/run/input.nml
 ```
 
-You will change them through the workflow:
+You will change the values through the workflow:
 
 ```
 $ cd $HOME/my_ufs_sandbox/cime/scripts/DORIAN_C96_GFSv15p2_EXP
