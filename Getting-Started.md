@@ -18,11 +18,6 @@ Then, to get the components:
 $ cd my_ufs_sandbox
 $ ./manage_externals/checkout_externals
 ```
-
-Finally, set the project ID.
-```
-$ export PROJECT=[Project ID]
-```
  
 ## 2. Prepare to Build
 
@@ -38,13 +33,20 @@ Once you have the prerequisite libraries built, the workflow must be able to fin
 $ source $WORK/NCEPLIBS-ufs-v1.0.0.beta04/bin/setenv_nceplibs.sh
 ```
 
-You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata. It is useful to include the commands to set UFS_SCRATCH and UFS_INPUT in your shell script.
+You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata. 
 
 ```
 $ mkdir -p $SCRATCH/inputs/ufs_inputdata
 $ export UFS_SCRATCH=$SCRATCH
 $ export UFS_INPUT=$SCRATCH/inputs
 ```
+
+Finally, set the project ID.
+```
+$ export PROJECT=[Project ID]
+```
+
+It is useful to include the commands to set UFS_SCRATCH and UFS_INPUT in your shell script.
 
 ## 3. Create a Case
 
