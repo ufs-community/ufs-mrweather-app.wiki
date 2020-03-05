@@ -103,7 +103,7 @@ $ ./case.submit
 ## 5. Check Your Results
 TODO: UPDATE THIS SECTION FOR NEW PLOTS
 
-There are several netcdf visualization tools, such as Ncview, NCL, Ferret, and Panoply.
+There are several netcdf visualization tools, such as Ncview, NCL, [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/.
 
 For simplicity the following NCL script is available. By default, this script plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 48h.
 
