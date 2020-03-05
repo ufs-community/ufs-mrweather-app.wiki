@@ -32,17 +32,17 @@ There are a number of prerequisite libraries that must be installed before build
 
 If you are not running on a pre-configured platform, you will need to build the required libraries and download the data. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
 
-Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.0.0.beta04`. You can check this:
-
-`
-$ printenv NCEPLIBS_DIR
-`
-
-You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata.
+Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.0.0.beta04`. On some systems (Stampede2, for example), you will need to source this file in your shell script in order for compute nodes to find it. For example, you would add the following to your .bashrc:
 
 ```
-$ export UFS_SCRATCH=$SCRATCH
+$ source $WORK/NCEPLIBS-ufs-v1.0.0.beta04/bin/setenv_nceplibs.sh
+```
+
+You will also need to create directories for inputs and outputs, typically in a user scratch space. Feel free to put these directories in other locations. Note that the UFS_INPUT environment variable needs to have a sub-directory called ufs_inputdata. It is useful to include the commands to set UFS_SCRATCH and UFS_INPUT in your shell script.
+
+```
 $ mkdir -p $SCRATCH/inputs/ufs_inputdata
+$ export UFS_SCRATCH=$SCRATCH
 $ export UFS_INPUT=$SCRATCH/inputs
 ```
 
