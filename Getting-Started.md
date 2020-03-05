@@ -100,11 +100,22 @@ $ ./case.submit
     
 ## 5. Check Your Results
 
-TODO: INSTRUCTIONS FOR HOW TO PLOT RESULTS.
+There are several netcdf visualization tools, such as Ncview, NCL, Ferret, and Panoply.
 
-To find your results:
+For simplicity the following NCL script is available. By default, this script plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 24h.
 
-To plot your results:
+​https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
 
-Compare your results with the following plots:
+```
+% cd <run_directory>
+% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
+% ncl plot_ufs_phyf.ncl
+```
+
+For reference and comparison, two example plots are below. They are consistent with the tag `ufs-v1.0.0.beta01`. Your results may look different if you are using a different branch or tag. 
+
+<table>
+  <td><a href="images/ufs-weather-model_tmp2m_24h.png"><img src="images/ufs-weather-model_tmp2m_24h.png" alt="2M Air Temperature"></a></td>
+  <td><a href="images/ufs-weather-model_tprcp_24h.png"><img src="images/ufs-weather-model_tprcp_24h.png" alt="Total Precipitation"></a></td>
+</table>
 
