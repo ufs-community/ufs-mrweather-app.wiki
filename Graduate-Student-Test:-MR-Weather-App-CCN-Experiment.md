@@ -12,28 +12,38 @@ Follow the instructions on the [Getting Started](https://github.com/ufs-communit
 
 ## Run the Experiment
 
-You will need to create another case directory for the experiment, and setup and build the new case.
+You will need to create another case directory for the experiment, and setup the new case.
 
 ```
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 $ ./create_newcase --case DORIAN_C96_GFSv15p2_EXP --compset GFSv15p2 --res C96 --workflow ufs-mrweather
+$ cd DORIAN_C96_GFSv15p2_EXP
 $ ./case.setup
-$ ./case.build
 ```
 
-Look at the values of ccn_l and ccn_o using preview_namelists - check the input.nml file.
+At this point, you can see the current values for CCN (`ccn_o = 100` and `ccn_l = 300`) by looking at the input.nml file:
 
-You should see:
 ```
-ccn_l = 300.
-ccn_o = 100.
+$ more $SCRATCH/DORIAN_C96_GFSv15p2_EXP/run/input.nml
 ```
 
-Open the file user_nl_ufsatm, and add the following lines:
+You will change them through the workflow:
+
+```
+$ cd $HOME/my_ufs_sandbox/cime/scripts/DORIAN_C96_GFSv15p2_EXP
+```
+
+Use your favorite editor to append the following to the entries in `user_nl_ufsatm`
+
 ```
 ccn_l = 900.
 ccn_o = 300.
 ```
+
+Next you will build the case:
+
+$ ./case.build
+
 
 ## Compare outputs
 
