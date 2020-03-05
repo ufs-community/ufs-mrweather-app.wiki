@@ -99,10 +99,11 @@ $ ./case.submit
 ```
     
 ## 5. Check Your Results
+TODO: UPDATE THIS SECTION FOR NEW PLOTS
 
 There are several netcdf visualization tools, such as Ncview, NCL, Ferret, and Panoply.
 
-For simplicity the following NCL script is available. By default, this script plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 24h.
+For simplicity the following NCL script is available. By default, this script plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 48h.
 
 ​https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
 
