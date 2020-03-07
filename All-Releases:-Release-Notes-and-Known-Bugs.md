@@ -1,7 +1,6 @@
 ## 3/11/2020: Medium-Range Weather Application 1.0 
 
-**Tag**
-v1.0.0
+**Tag** ufs-v1.0.0
 
 **Release Notes**
 
