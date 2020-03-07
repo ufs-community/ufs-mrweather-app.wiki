@@ -99,22 +99,35 @@ Now you can run:
 ```
 $ ./case.submit
 ```
+
+Your outputs will be in the $SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a successful run, the directory will look like this:
+
     
 ## 5. Check Your Results
 
 There are several netcdf visualization tools, such as Ncview, NCL, [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/).
 
-For simplicity the following NCL script is available. By default, this script plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 48h.
+For visually checking the results of your run, we have provided a NCL script that plots 2m temperature (tmp2m) and total precipitation (tprcp) at 48h.
 
-​https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
+You will need to load NCL first. Here are some examples of how to do this:
 
 ```
-% cd <run_directory>
+# Load NCL module 
+# On Cheyenne: 
+module load intel/18.0.5 ncl/6.6.2
+# On Stampede2:
+module load ncl_ncarg/6.3.0
+```
+
+Then run the script:
+
+```
+% cd $SCRATCH/DORIAN_C96_GFSv15p2/run
 % wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
 % ncl plot_ufs_phyf.ncl
 ```
 
-For reference and comparison, two example plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
+The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
 
 <a href="images/ufs-weather-model_tmp2m_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76151005-4b584800-606d-11ea-9654-717a1f7a1922.png" alt="2M Air Temperature"></a>
 
