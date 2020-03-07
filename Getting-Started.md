@@ -101,7 +101,6 @@ $ ./case.submit
 ```
     
 ## 5. Check Your Results
-TODO: UPDATE THIS SECTION FOR NEW PLOTS
 
 There are several netcdf visualization tools, such as Ncview, NCL, [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/.
 
