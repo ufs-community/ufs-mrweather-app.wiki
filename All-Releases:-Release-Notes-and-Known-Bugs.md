@@ -1,14 +1,17 @@
 ## 3/11/2020: Medium-Range Weather Application 1.0 
-**Documentation** 
-* Users Guide 
 
 **Release Notes**
-* The UFS atmosphere is the only model component in this release of the application.
-* Supported resolutions are C96, C192, C384, and C768, all with 64 vertical levels.
-* Supported physics options are GFSv15p2 and GFSv16beta.
+
+[A release description is provided here.](https://ufscommunity.org/index.html#/news/medrangeweatherapp)
 
 **Known Bugs**
-* Known bug 1
+
+* NCEPLIBS-external and NCEPLIBS: (for both) If cmake finds netcdf and netcdf-fortran, it writes the correct log message to stdout, but later on says “Found NETCDF_LIBRARIES: [empty]“. This can be disregarded as long as cmake said beforehand that it found netcdf and netcdf-fortran.
+
+* CIME: If a user sets STOP_OPTION as “nseconds” using xmlchange command, the stop time of the simulation is calculated incorrectly. Actually, it is a bug in buildnml and STOP_N needs to be divided by 3600 rather than 60.
+
+* Other known bugs will be added as discovered.
+
 
 
 
