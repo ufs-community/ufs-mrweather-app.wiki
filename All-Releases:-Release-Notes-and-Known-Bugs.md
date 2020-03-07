@@ -12,8 +12,7 @@
 
 * CIME: If a user sets STOP_OPTION as “nseconds” using xmlchange command, the stop time of the simulation is calculated incorrectly. Actually, it is a bug in buildnml and STOP_N needs to be divided by 3600 rather than 60.
 
-* Other known bugs will be added as discovered.
-
+* Also see Known Bugs for NCEPLIBS and NCEPLIBS-external.
 
 
 
