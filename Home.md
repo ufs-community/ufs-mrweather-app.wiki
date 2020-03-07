@@ -9,7 +9,7 @@ This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-mrwe
 ## Documentation and User Support
 The UFS Medium-Range Weather Application User's Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
 
-You may want to look at different versions of the documentation depending on what you are trying to do.
+You may want to look at different versions of the Medium-Range Weather Application depending on what you are trying to do:
 
 | Version | Description |
 | :---    | :--- |
