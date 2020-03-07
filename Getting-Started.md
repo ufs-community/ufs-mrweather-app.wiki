@@ -116,7 +116,7 @@ For simplicity the following NCL script is available. By default, this script pl
 
 For reference and comparison, two example plots are below. They are consistent with the tag `ufs-v1.0.0.beta01`. Your results may look different if you are using a different branch or tag. 
 
-<a href="images/ufs-weather-model_tmp2m_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76150626-b1db6700-6069-11ea-8d20-c3b85be3c62d.png" alt="2M Air Temperature"></a>
+<a href="images/ufs-weather-model_tmp2m_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76151005-4b584800-606d-11ea-9654-717a1f7a1922.png" alt="2M Air Temperature"></a>
 
 <a href="images/ufs-weather-model_tprcp_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76150896-3b8c3400-606c-11ea-8a45-2b592837ac92.png" alt="Total Precipitation"></a>
 
