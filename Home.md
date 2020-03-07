@@ -13,8 +13,8 @@ You may want to look at different versions of the Medium-Range Weather Applicati
 
 | Version | Description |
 | :---    | :--- |
-| [Tag ufs-v1.0.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.0.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section and [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
-| [Latest]( https://ufs-weather-model.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
+| [Tag ufs-v1.0.0]( https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section and [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
+| [Latest]( https://ufs-mrweather-app.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
 
 You can also get expert help through a community forum.
 
