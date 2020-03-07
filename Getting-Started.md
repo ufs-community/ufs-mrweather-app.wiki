@@ -46,7 +46,7 @@ Finally, set the project ID.
 $ export PROJECT=[Project ID]
 ```
 
-It is useful to include the commands to set UFS_SCRATCH and UFS_INPUT in your shell script.
+**Note that on Stampede2 you must include the commands to set PROJECT, UFS_SCRATCH and UFS_INPUT environment variables in your .bashrc or equivalent script.**
 
 ## 3. Create a Case
 
