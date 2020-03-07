@@ -118,6 +118,6 @@ For reference and comparison, two example plots are below. They are consistent w
 
 <table>
   <td><a href="images/ufs-weather-model_tmp2m_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76150626-b1db6700-6069-11ea-8d20-c3b85be3c62d.png" alt="2M Air Temperature"></a></td>
-  <td><a href="images/ufs-weather-model_tprcp_24h.png"><img src="images/ufs-weather-model_tprcp_24h.png" alt="Total Precipitation"></a></td>
+  <td><a href="images/ufs-weather-model_tprcp_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76150896-3b8c3400-606c-11ea-8a45-2b592837ac92.png" alt="Total Precipitation"></a></td>
 </table>
 
