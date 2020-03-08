@@ -2,7 +2,7 @@ The instructions on this page will enable you to build and run a simulation with
 
 More detailed instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
 
-The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directories on your system (and on Cheyenne and Hera, $USER).
+The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directories on your system (and on some platforms, $USER).
 
 ## 1. Download the Code
 
