@@ -104,9 +104,6 @@ $ ./case.submit
 Your outputs will be in the $SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a successful run, the directory will look like this:
 
 <a href="image_2003_run_dir.png"><img src="https://user-images.githubusercontent.com/3519281/76156251-e45e8180-60b4-11ea-9013-7348a6f64656.png" alt="run directory"></a>
-
-https://user-images.githubusercontent.com/3519281/76156251-e45e8180-60b4-11ea-9013-7348a6f64656.png
-
     
 ## 5. Check Your Results
 
