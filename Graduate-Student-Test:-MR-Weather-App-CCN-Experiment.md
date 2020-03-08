@@ -77,7 +77,7 @@ $ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/to
 $ ncl plot_ufs_phyf_diff.ncl 'c="simple-test-case.control"' 't="simple-test-case.test"'
 ```
 
-Your NCL output of Atmospheric Column Total Cloud Cover Difference (tcdc_aveclm) should look like this:
+Your NCL output of atmospheric column total cloud cover difference (tcdc_aveclm) should look like this:
 
 <a href="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png"><img src="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png" alt="Atmos Column Total Cloud Cover Difference"></a>
 
