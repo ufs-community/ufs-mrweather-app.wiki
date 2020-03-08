@@ -69,15 +69,15 @@ You can look at the difference using [NCL](https://www.ncl.ucar.edu/). If you ha
 
 We are providing a script that plots the differences between control and test runs for 2m temperature (tmp2m), total precipitation (tprcp), and atmospheric column total cloud cover (tcdc_aveclm) at 48h.
 
-To get and run this NCL script execute the following commands. This script will produce png files for each variable being plotted.
+To get and run this NCL script execute the following commands. This script will produce png files for each variable being plotted. The argument `"c="` is the control run directory, and `"t="` is the test run directory.
 
 ```
 $ cd $SCRATCH
-$ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf_diff.ncl
-$ ncl plot_ufs_phyf_diff.ncl 'c="simple-test-case.control"' 't="simple-test-case.test"'
+$ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf_diff.ncl
+$ ncl plot_ufs_sfcf_diff.ncl 'c="DORIAN_C96_GFSv15p2/run"' 't="DORIAN_C96_GFSv15p2_EXP/run"'
 ```
 
-Your NCL output of atmospheric column total cloud cover difference (tcdc_aveclm) should look like this:
+Your NCL output of atmospheric column total cloud cover difference should look like this:
 
 <a href="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png"><img src="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png" alt="Atmos Column Total Cloud Cover Difference"></a>
 
