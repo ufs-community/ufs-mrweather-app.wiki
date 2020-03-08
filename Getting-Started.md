@@ -50,7 +50,7 @@ $ export PROJECT=[Project ID]
 
 ## 3. Create a Case
 
-The next step is to set up a case. The create_newcase command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
+The next step is to set up a case. The `create_newcase` command creates a case directory containing the scripts and XML files to configure a case for the requested resolution, component set, and machine.
 
 First change into the scripts directory:
 ```
