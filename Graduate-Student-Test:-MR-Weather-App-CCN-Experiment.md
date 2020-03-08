@@ -8,7 +8,7 @@ Cloud condensation nuclei (CCN) are small particles suspended in the atmosphere 
 
 ## Run the Control Case
 
-Follow the instructions on the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) page to run the Hurricane Dorian case at C96 resolution, with the GFSv15p2 physics, without the post-processor turned on, for two days.
+Follow the instructions on the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) page to run the Hurricane Dorian case at C96 resolution, with the GFSv15p2 physics, for two days.
 
 ## Run the Experiment
 
