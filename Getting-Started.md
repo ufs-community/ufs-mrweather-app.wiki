@@ -57,7 +57,8 @@ First change into the scripts directory:
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
 
-If you are running on a pre-configured platform or Stampede2:
+If you are running on a pre-configured platform or Stampede2, the following command will build your case. If not, you may need some additional arguments - please see the [Users Guide](https://ufs-weather-model.readthedocs.io/en/ufs-v1.0.0/).
+
 ```
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
 ```
