@@ -148,7 +148,7 @@ $ ncl plot_ufs_sfcf.ncl
 
 The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
 
-<a href="images/ufs-weather-model_tmp2m_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png" alt="2M Air Temperature"></a>
+<a href="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png"><img src="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png" alt="2M Air Temperature"></a>
 
-<a href="images/ufs-weather-model_tprcp_24h.png"><img src="https://user-images.githubusercontent.com/3519281/76155539-71500d80-60aa-11ea-8cef-e27733c066e2.png" alt="Total Precipitation"></a>
+<a href="https://user-images.githubusercontent.com/3519281/76155539-71500d80-60aa-11ea-8cef-e27733c066e2.png"><img src="https://user-images.githubusercontent.com/3519281/76155539-71500d80-60aa-11ea-8cef-e27733c066e2.png" alt="Total Precipitation"></a>
 
