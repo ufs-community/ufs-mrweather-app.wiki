@@ -79,7 +79,7 @@ If you are running on a pre-configured or configurable platform, the following c
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
 ```
 
-The compset setting specifies the choice of atmospheric physics package (you can read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-weather-model.readthedocs.io/en/ufs-v1.0.0/)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
+The compset setting specifies the choice of atmospheric physics package (you can read more about the different options in the [Medium-Range Weather Application Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs are in NetCDF format on model levels.
     
 Next you will create the scripts needed to run the model, and also the model namelist files:
 
