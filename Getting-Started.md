@@ -124,7 +124,7 @@ Then run the script:
 
 ```
 % cd $SCRATCH/DORIAN_C96_GFSv15p2/run
-% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
+% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf.ncl
 % ncl plot_ufs_phyf.ncl
 ```
 
