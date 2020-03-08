@@ -65,25 +65,16 @@ $ ls $SCRATCH/DORIAN_C96_GFSv15p2_EXP/run
 
 Changing the concentration of CCN creates a noticeable difference in the total cloud cover. Now that you've completed both runs compare the total cloud cover before and after the CCN change.
 
-You can look at the difference using [NCL](https://www.ncl.ucar.edu/) with the following script. By default, this script plots the differences between control and test runs for 2m temperature (tmp2m), total precipitation (tprcp), and atmospheric column total cloud cover (tcdc_aveclm) at 48h.
+You can look at the difference using [NCL](https://www.ncl.ucar.edu/). If you haven't yet loaded the modulefiles for NCL, look at the Check Your Results section of the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) page.
 
-You can download the script here:<br>
-[https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf_diff.ncl](https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf_diff.ncl)
+We are providing a script that plots the differences between control and test runs for 2m temperature (tmp2m), total precipitation (tprcp), and atmospheric column total cloud cover (tcdc_aveclm) at 48h.
 
-To use NCL, load the following modulefiles:
-
-| System    | Modules                                                      |
-| --------- | ------------------------------------------------------------ |
-| Cheyenne  | ```module load intel/18.0.5 ncl/6.6.2```                                  |
-| Stampede2 | ```module load ncl_ncarg/6.3.0```                            |
-| Hera      | ```module load ncl/6.5.0```                                  |
-
-To run this NCL script execute the following commands. This script will produce png files for each variable being plotted.
+To get and run this NCL script execute the following commands. This script will produce png files for each variable being plotted.
 
 ```
-% cd <working_directory>
-% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf_diff.ncl
-% ncl plot_ufs_phyf_diff.ncl 'c="simple-test-case.control"' 't="simple-test-case.test"'
+$ cd $SCRATCH
+$ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf_diff.ncl
+$ ncl plot_ufs_phyf_diff.ncl 'c="simple-test-case.control"' 't="simple-test-case.test"'
 ```
 
 Your NCL output of Atmospheric Column Total Cloud Cover Difference (tcdc_aveclm) should look like this:
@@ -91,10 +82,6 @@ Your NCL output of Atmospheric Column Total Cloud Cover Difference (tcdc_aveclm)
 <table>
   <td><a href="images/ufs-weather-model_tcdc_aveclm_diff.png"><img src="images/ufs-weather-model_tcdc_aveclm_diff.png" alt="Atmos Column Total Cloud Cover Difference"></a></td>
 </table>
-
-#### Other Visualization Tools
-
-For other visualization tools see [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/).
 
 
 
