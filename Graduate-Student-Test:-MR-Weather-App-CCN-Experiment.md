@@ -55,7 +55,11 @@ $ ./xmlchange USER_REQUESTED_WALLTIME=00:45:00
 $ ./case.submit
 ```
 
-Once again, you should see te output files shown in Getting Started in the case run directory for the experiment.
+Once again, you should see the output files shown in Getting Started in the case run directory for the experiment:
+
+```
+$ ls $SCRATCH/DORIAN_C96_GFSv15p2_EXP/run
+```
 
 ## Compare outputs
 
