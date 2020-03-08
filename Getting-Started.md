@@ -36,12 +36,18 @@ $ source $WORK/NCEPLIBS-ufs-v1.0.0/bin/setenv_nceplibs.sh
 ```
 ### Set Environment Variables
 
-You will need to create directories for inputs and outputs, typically in a user scratch space. If you are on a pre-configured platform, the inputs already exist and you just need to set the environment variables to the indicated values.
+You will need to set the environmental variables that point to directories for inputs and outputs, typically in a user scratch space. If you are on a pre-configured platform, the inputs already exist and you just need to set the environment variables to the values in the table.
 
-| Platform      | `$UFS_INPUT`                        | `$UFS_SCRATCH`           |
-| :--           | :--                                 | :--                      |
-| NCAR cheyenne | `$CESMDATAROOT`                     | `/glade/scratch/$USER`   |
-| NOAA hera     | `/scratch1/NCEPDEV/stmp2/CIME_UFS`  | `<my-project-dir>/$USER` |
+On Cheyenne:
+```
+$ export UFS_INPUT=$CESMDATAROOT
+$ export UFS_SCRATCH=/glade/scratch/$USER
+```
+On Hera:
+```
+$ export UFS_INPUT=/scratch1/NCEPDEV/stmp2/CIME_UFS
+$ export UFS_SCRATCH=<my-project-dir>/$USER
+```
 
 If you aren't on a pre-configured platform, the workflow will download the necessary input files for you. You only need to indicate where to put the files. Feel free to put these directories in other locations. Note that the `UFS_INPUT` environment variable needs to have a sub-directory called `ufs_inputdata`.
 
