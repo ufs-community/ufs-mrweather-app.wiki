@@ -21,7 +21,7 @@ $ ./manage_externals/checkout_externals
  
 ## 2. Prepare to Build
 
-[See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers).
+[See this link to determine the level of support for your platform and compiler](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers) (e.g. pre-configured, configurable, ...)
 
 ### Build Libraries
 
