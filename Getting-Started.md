@@ -142,7 +142,7 @@ Then get and run the script:
 ```
 % cd $SCRATCH/DORIAN_C96_GFSv15p2/run
 % wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf.ncl
-% ncl plot_ufs_phyf.ncl
+% ncl plot_ufs_sfcf.ncl
 ```
 
 The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
