@@ -129,14 +129,11 @@ For visually checking the results of your run, we have provided a NCL script tha
 
 You will need to load NCL first. Here are some examples of how to do this:
 
-On Cheyenne: 
-```
-$ module load intel/18.0.5 ncl/6.6.2
-```
-On Stampede2:
-```
-$ module load ncl_ncarg/6.3.0
-```
+| System    | Modules                                                      |
+| --------- | ------------------------------------------------------------ |
+| Cheyenne  | ```module load intel/18.0.5 ncl/6.6.2```                                  |
+| Stampede2 | ```module load ncl_ncarg/6.3.0```                            |
+| Hera      | ```module load ncl/6.5.0```                                  |
 
 Then get and run the script:
 
