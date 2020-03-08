@@ -73,7 +73,7 @@ First change into the scripts directory:
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
 
-If you are running on a pre-configured or configurable platforms, the following command will build your case. If not, you may need some additional arguments - see the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/).
+If you are running on a pre-configured or configurable platform, the following command will build your case. If not, you may need some additional arguments - see the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/).
 
 ```
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
