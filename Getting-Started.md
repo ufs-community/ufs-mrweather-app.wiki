@@ -9,7 +9,7 @@ The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directo
 To download the Medium-Range Weather Application, with externals pointing to its constituent components, go to your $HOME directory and enter:
 
 ```
-$ git clone https://github.com/ufs-community/ufs-mrweather-app.git my_ufs_sandbox
+$ git clone https://github.com/ufs-community/ufs-mrweather-app.git -b ufs-v1.0.0 my_ufs_sandbox
 ```
 
 Then, to get the components:
