@@ -1,6 +1,6 @@
 The instructions on this page will enable you to build and run a simulation with initial conditions from August 29, 2019, during Hurricane Dorian. The simulation is configured for a C96 (~100km) resolution and will run for 2 days. The code base includes [the UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki), with pre- and post-processing, running in the Common Infrastructure for Modeling Earth (CIME) workflow.
 
-More detailed instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-weather-model.readthedocs.io/en/ufs-v1.0.0/). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
+More detailed instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
 
 The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directories on your system.
 
@@ -67,7 +67,7 @@ First change into the scripts directory:
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
 
-If you are running on a pre-configured platform or Stampede2, the following command will build your case. If not, you may need some additional arguments - please see the [Users Guide](https://ufs-weather-model.readthedocs.io/en/ufs-v1.0.0/).
+If you are running on a pre-configured platform or Stampede2, the following command will build your case. If not, you may need some additional arguments - see the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/).
 
 ```
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
