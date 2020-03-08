@@ -20,12 +20,6 @@ You can also get expert help through a community forum.
 
 <a href="https://forums.ufscommunity.org/forum/medium-range-weather-application"><img width="700" alt="image_2002_mrw_support_forum" src="https://user-images.githubusercontent.com/3519281/74349054-e876d800-4d70-11ea-96cf-11c61047eaa5.png"></a>
 
-### Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
-```
-% git clone https://github.com/ufs-community/ufs-mrweather-app
-% cd ufs-mrweather-app
-% git checkout develop (or tags)
-% ./manage_externals/checkout_externals
-```
+
 
 
