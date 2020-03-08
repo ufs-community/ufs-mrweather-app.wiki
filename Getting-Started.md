@@ -137,7 +137,7 @@ module load intel/18.0.5 ncl/6.6.2
 module load ncl_ncarg/6.3.0
 ```
 
-Then run the script:
+Then get and run the script:
 
 ```
 % cd $SCRATCH/DORIAN_C96_GFSv15p2/run
