@@ -7,9 +7,9 @@ This repository contains the model code and external links needed to build the U
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) section that leads you through a quick example. It also includes a [Graduate Student Test](https://github.com/ufs-community/ufs-mrweather-app/wiki/Graduate-Student-Test%3A-MR-Weather-App-CCN-Experiment) based on that example. The Graduate Student Test is a way for students, postdocs and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
 
 ## Documentation and User Support
-The UFS Medium-Range Weather Application User's Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
+The UFS Medium-Range Weather Application Users Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
 
-You may want to look at different versions of the Medium-Range Weather Application depending on what you are trying to do:
+You may want to look at different versions of the Users Guide depending on what you are trying to do:
 
 | Version | Description |
 | :---    | :--- |
