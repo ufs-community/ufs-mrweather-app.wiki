@@ -36,7 +36,7 @@ $ source $WORK/NCEPLIBS-ufs-v1.0.0/bin/setenv_nceplibs.sh
 ```
 ### Set Environment Variables
 
-You will need to set the environmental variables that point to directories for inputs and outputs, typically in a user scratch space. If you are on a pre-configured platform, the inputs already exist and you just need to set the environment variables to the values in the table.
+You will need to set the environmental variables that point to directories for inputs and outputs, typically in a user scratch space. If you are on a pre-configured platform, the inputs already exist and you just need to set the environment variables to the values below.
 
 On Cheyenne:
 ```
