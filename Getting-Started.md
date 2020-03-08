@@ -123,26 +123,27 @@ Your outputs will be in the $SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a 
     
 ## 5. Check Your Results
 
-There are several netcdf visualization tools, such as Ncview, NCL, [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/).
+There are several netcdf visualization tools, such as [Ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html), [NCL](https://www.ncl.ucar.edu/), [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/).
 
 For visually checking the results of your run, we have provided a NCL script that plots 2m temperature (tmp2m) and total precipitation (tprcp) at 48h.
 
 You will need to load NCL first. Here are some examples of how to do this:
 
+On Cheyenne: 
 ```
-# Load NCL module 
-# On Cheyenne: 
-module load intel/18.0.5 ncl/6.6.2
-# On Stampede2:
-module load ncl_ncarg/6.3.0
+$ module load intel/18.0.5 ncl/6.6.2
+```
+On Stampede2:
+```
+$ module load ncl_ncarg/6.3.0
 ```
 
 Then get and run the script:
 
 ```
-% cd $SCRATCH/DORIAN_C96_GFSv15p2/run
-% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf.ncl
-% ncl plot_ufs_sfcf.ncl
+$ cd $SCRATCH/DORIAN_C96_GFSv15p2/run
+$ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf.ncl
+$ ncl plot_ufs_sfcf.ncl
 ```
 
 The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
