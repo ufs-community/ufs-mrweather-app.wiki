@@ -24,10 +24,10 @@ $ ./case.setup
 At this point, you can see the current values for CCN (`ccn_o = 100` and `ccn_l = 300`) by looking at the input.nml file:
 
 ```
-$ more $SCRATCH/DORIAN_C96_GFSv15p2_EXP/run/input.nml
+$ more $SCRATCH/DORIAN_C96_GFSv15p2/run/input.nml
 ```
 
-You will change the values through the workflow:
+You will set the values through the workflow:
 
 ```
 $ cd $HOME/my_ufs_sandbox/cime/scripts/DORIAN_C96_GFSv15p2_EXP
