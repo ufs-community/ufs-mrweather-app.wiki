@@ -21,7 +21,7 @@ $ cd DORIAN_C96_GFSv15p2_EXP
 $ ./case.setup
 ```
 
-At this point, you can see the current values for CCN (`ccn_o = 100` and `ccn_l = 300`) by looking at the input.nml file:
+At this point, you can see the current values for CCN (`ccn_o = 100` and `ccn_l = 300`) by looking at the input.nml file in the control run:
 
 ```
 $ more $SCRATCH/DORIAN_C96_GFSv15p2/run/input.nml
