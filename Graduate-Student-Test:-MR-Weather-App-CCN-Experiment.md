@@ -69,7 +69,7 @@ You can look at the difference using [NCL](https://www.ncl.ucar.edu/). If you ha
 
 We are providing a script that plots the differences between control and test runs for 2m temperature (tmp2m), total precipitation (tprcp), and atmospheric column total cloud cover (tcdc_aveclm) at 48h.
 
-To get and run this NCL script execute the following commands. This script will produce png files for each variable being plotted. The argument `"c="` is the control run directory, and `"t="` is the test run directory. (_If you are running the 12 hour simulation, you will need to cahnge this parameter in the script._)
+To get and run this NCL script execute the following commands. This script will produce png files for each variable being plotted. The argument `"c="` is the control run directory, and `"t="` is the test run directory. (_If you are running the 12 hour simulation, you will need to change this parameter in the script._)
 
 ```
 $ cd $SCRATCH
