@@ -83,7 +83,7 @@ Your NCL output of atmospheric column total cloud cover difference should look l
 
 Or, if you ran 12 hour simulations, like this:
 
-<a href="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png"><img src="https://user-images.githubusercontent.com/3519281/76157696-88eabe80-60c9-11ea-9f66-340d89f99682.png" alt="Atmos Column Total Cloud Cover Difference"></a>
+<a href="https://user-images.githubusercontent.com/3519281/77612077-cd10f800-6eec-11ea-8c6f-5b2137209e0d.png"><img src="https://user-images.githubusercontent.com/3519281/77612077-cd10f800-6eec-11ea-8c6f-5b2137209e0d.png" alt="Atmos Column Total Cloud Cover Difference"></a>
 
 
 
