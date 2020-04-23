@@ -25,6 +25,7 @@
 
 _Applications (include workflow)_
 * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
+* [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
 
 _Models_
 * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
