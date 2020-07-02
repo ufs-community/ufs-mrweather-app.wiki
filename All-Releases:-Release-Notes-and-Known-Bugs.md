@@ -4,7 +4,7 @@
 
 **Release Notes**
 
-[A release description is provided here.](https://ufscommunity.org/index.html#/news/medrangeweatherapp)
+[A release description is provided here.](https://ufscommunity.org/news/medrangeweatherapp/)
 
 **Known Bugs**
 
