@@ -1,6 +1,6 @@
 # Welcome to the UFS Medium-Range Weather Application wiki!
 
-_If you are looking for the first UFS application release (the Medium-Range Weather Application 1.0) you are in the right place! See the [All Releases](https://github.com/ufs-community/ufs-mrweather-app/wiki/All-Releases%3A-Release-Notes-and-Known-Bugs) page for release notes and known bugs._
+_If you are looking for the first UFS application release (the Medium-Range Weather Application 1.1) you are in the right place! See the [All Releases](https://github.com/ufs-community/ufs-mrweather-app/wiki/All-Releases%3A-Release-Notes-and-Known-Bugs) page for release notes and known bugs._
 
 This repository contains the model code and external links needed to build the UFS Medium-Range Weather Application, which  focuses on atmospheric behavior out to about two weeks. This application includes a user-friendly workflow, with pre-processing (preparation of inputs), a forecast model, and post-processing. The forecast model used in this application is the UFS Weather Model: https://github.com/ufs-community/ufs-weather-model/wiki
 
@@ -13,6 +13,7 @@ Depending on what you are doing, you may need different versions of the Users Gu
 
 | Version | Description |
 | :---    | :--- |
+| [Tag ufs-v1.1.0]( https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) section. |
 | [Tag ufs-v1.0.0]( https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-mrweather-app/wiki/Getting-Started) section and [Graduate Student Test](https://github.com/ufs-community/ufs-mrweather-app/wiki/Graduate-Student-Test%3A-MR-Weather-App-CCN-Experiment). |
 | [Latest]( https://ufs-mrweather-app.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
 
