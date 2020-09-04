@@ -1,6 +1,6 @@
 The instructions on this page will enable you to build and run a simulation with initial conditions from August 29, 2019, during Hurricane Dorian. The simulation is configured for a C96 (~100km) resolution and will run for 2 days. The code base includes [the UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki), with pre- and post-processing, running in the Common Infrastructure for Modeling Earth (CIME) workflow.
 
-More detailed instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
+More detailed instructions are available in the [Medium-Range Weather Application Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/). If you have trouble with any of the commands in this section, it is a good idea to check the "Workflow Quick Start" section of the Users Guide for troubleshooting tips.
 
 The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directories on your system (and on some platforms, $USER).
 
@@ -9,7 +9,7 @@ The instructions here assume you have defined $WORK, $HOME, and $SCRATCH directo
 To download the Medium-Range Weather Application, with externals pointing to its constituent components, go to your $HOME directory and enter:
 
 ```
-$ git clone https://github.com/ufs-community/ufs-mrweather-app.git -b ufs-v1.0.0 my_ufs_sandbox
+$ git clone https://github.com/ufs-community/ufs-mrweather-app.git -b ufs-v1.1.0 my_ufs_sandbox
 ```
 
 Then, to get the components:
@@ -25,18 +25,19 @@ $ ./manage_externals/checkout_externals
 
 ### Build Libraries
 
-There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system, and there will be an input data directory with the sample data for this experiment all prepared. You can skip ahead to the **Set Environment Variables** step.
+There are a number of prerequisite libraries that must be installed before building and running this application. If you are running on a pre-configured platform, those libraries are already installed on your system. 
 
-If you are not running on a pre-configured platform, you will need to build the required libraries and download the data. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
+If you are not running on a pre-configured platform, you will need to build the required libraries. The [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki) is the starting point for building the libraries.
 
-Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.0.0`. **On some systems (Stampede2, for example), you MUST source this file in your .bashrc or equivalent script in order for compute nodes to find it.** For example, you would add the following to your .bashrc:
+Once you have the prerequisite libraries built, the workflow must be able to find them, via the environment variable `NCEPLIBS_DIR`. If you followed the instructions on the NCEPLIBS-external wiki page, the `NCEPLIBS_DIR` should be set to `$WORK/NCEPLIBS-ufs-v1.1.0`. **On some systems (Stampede2, for example), you MUST source this file in your .bashrc or equivalent script in order for compute nodes to find it.** For example, you would add the following to your .bashrc:
 
 ```
 $ source $WORK/NCEPLIBS-ufs-v1.0.0/bin/setenv_nceplibs.sh
 ```
-### Set Environment Variables
 
-You will need to set the environmental variables that point to directories for inputs and outputs, typically in a user scratch space. If you are on a pre-configured platform, the inputs already exist and you just need to set the environment variables to the values below.
+### Stage Raw Initial Conditions on Disk and Set Environment Variable to Describe Input Location
+
+If you are on Hera or Cheyenne, there will be an input data directory with the sample data for this experiment all prepared. You need to set an environment variable to indicate this location to the App.
 
 On Cheyenne:
 ```
@@ -49,18 +50,55 @@ $ export UFS_INPUT=/scratch1/NCEPDEV/stmp2/CIME_UFS
 $ export UFS_SCRATCH=<my-project-dir>/$USER
 ```
 
-If you aren't on a pre-configured platform, the workflow will download the necessary input files for you. You only need to indicate where to put the files. Feel free to put these directories in other locations. Note that the `UFS_INPUT` environment variable needs to have a sub-directory called `ufs_inputdata`.
+If you are running on Hera or Cheyenne, you can skip ahead to the **Set Environment Variables** step. For all other platforms, you need to stage the raw initial conditions on disk, typically in a user scratch space (referred to here as $SCRATCH), before you can run the experiment.  First, you need to create top-level directory for staging the data for this case.
+
+`mkdir -p $SCRATCH/inputs/ufs_inputdata/201908/20190829`
+
+Next, you need to retrieve the raw initial conditions file from a ftp site and link it to the name expected by the App.
 
 ```
-$ mkdir -p $SCRATCH/inputs/ufs_inputdata
-$ export UFS_SCRATCH=$SCRATCH
+cd $SCRATCH/inputs/ufs_inputdata/201908/20190829
+wget -c https://ftp.emc.ncep.noaa.gov/EIB/UFS/inputdata/201908/20190829/gfs_4_20190829_0000_000.grb2
+ln -s gfs_4_20190829_0000_000.grb2 atm.input.ic.grb2
+```
+
+Finally, you need to indicate where you staged the files. 
+
+```
 $ export UFS_INPUT=$SCRATCH/inputs
 ```
 
-Finally, set the project ID.
+### Set Environment Variable to Describe Output Location
+
+You need to tell the App where to write the output files.
+
+For example, on Cheyenne, use:
+
+```
+$ export UFS_SCRATCH=/glade/scratch/$USER
+```
+On Hera, use:
+
+```
+$ export UFS_SCRATCH=<my-project-dir>/$USER
+```
+On other platforms, similarly set $UFS_SCRATCH to a location on disk where you have permission to write.
+
+### Additional Environment Variables 
+
+There are three additional environment variables you need to set. You need to tell the app which compute project you will use.
 ```
 $ export PROJECT=[Project ID]
+
 ```
+
+The last two environment variables are:
+```
+$ export UFS_DRIVER=nems
+$ export CIME_MODEL=ufs
+```
+
+
 
 **Note that on Stampede2 you must also include the commands to set `PROJECT`, `UFS_SCRATCH` and `UFS_INPUT` environment variables in your .bashrc or equivalent script.**
 
