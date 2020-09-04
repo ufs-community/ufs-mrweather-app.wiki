@@ -35,19 +35,17 @@ Once you have the prerequisite libraries built, the workflow must be able to fin
 $ source $WORK/NCEPLIBS-ufs-v1.0.0/bin/setenv_nceplibs.sh
 ```
 
-### Stage Raw Initial Conditions on Disk and Set Environment Variable to Describe Input Location
+### Stage Raw Initial Conditions on Disk and Set Environment Variable to Describe Their Location
 
 If you are on Hera or Cheyenne, there will be an input data directory with the sample data for this experiment all prepared. You need to set an environment variable to indicate this location to the App.
 
 On Cheyenne:
 ```
 $ export UFS_INPUT=$CESMDATAROOT
-$ export UFS_SCRATCH=/glade/scratch/$USER
 ```
 On Hera:
 ```
 $ export UFS_INPUT=/scratch1/NCEPDEV/stmp2/CIME_UFS
-$ export UFS_SCRATCH=<my-project-dir>/$USER
 ```
 
 If you are running on Hera or Cheyenne, you can skip ahead to the **Set Environment Variables** step. For all other platforms, you need to stage the raw initial conditions on disk, typically in a user scratch space (referred to here as $SCRATCH), before you can run the experiment.  First, you need to create top-level directory for staging the data for this case.
@@ -77,28 +75,29 @@ For example, on Cheyenne, use:
 ```
 $ export UFS_SCRATCH=/glade/scratch/$USER
 ```
+
 On Hera, use:
 
 ```
 $ export UFS_SCRATCH=<my-project-dir>/$USER
 ```
+
 On other platforms, similarly set $UFS_SCRATCH to a location on disk where you have permission to write.
 
 ### Additional Environment Variables 
 
 There are three additional environment variables you need to set. You need to tell the app which compute project you will use.
+
 ```
 $ export PROJECT=[Project ID]
-
 ```
 
 The last two environment variables are:
+
 ```
 $ export UFS_DRIVER=nems
 $ export CIME_MODEL=ufs
 ```
-
-
 
 **Note that on Stampede2 you must also include the commands to set `PROJECT`, `UFS_SCRATCH` and `UFS_INPUT` environment variables in your .bashrc or equivalent script.**
 
@@ -111,13 +110,13 @@ First change into the scripts directory:
 $ cd $HOME/my_ufs_sandbox/cime/scripts
 ```
 
-If you are running on a pre-configured or configurable platform, the following command will build your case. If not, you may need some additional arguments - see the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/).
+If you are running on a pre-configured or configurable platform, the following command will build your case. If not, you may need some additional arguments - see the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/).
 
 ```
 $ ./create_newcase --case DORIAN_C96_GFSv15p2 --compset GFSv15p2 --res C96 --workflow ufs-mrweather  
 ```
 
-The compset setting specifies the choice of atmospheric physics package (you can read more about the different options in the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.0.0/)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs for this example are in NetCDF format on model levels.
+The compset setting specifies the choice of atmospheric physics package (you can read more about the different options in the [Users Guide](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/)). The workflow setting does not include post-processing, which translates the model outputs into the GRIB2 format on pressure levels. Model outputs for this example are in NetCDF format on model levels.
     
 Next you will create the scripts needed to run the model, and also the model namelist files:
 
@@ -163,7 +162,7 @@ Your outputs will be in the $SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a 
 
 There are many NetCDF visualization tools, such as [Ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html), [NCL](https://www.ncl.ucar.edu/), [Ferret](https://ferret.pmel.noaa.gov/Ferret/) and [Panoply](https://www.giss.nasa.gov/tools/panoply/).
 
-For visually checking the results of your run, we have provided a NCL script that plots 2m temperature (tmp2m) and total precipitation (tprcp) at 48h.
+For visually checking the results of your run, we have provided a NCL script that plots 2-m temperature (tmp2m) and total precipitation (tprcp) at 48 h.
 
 You will need to load NCL first. Here are some examples of how to do this:
 
@@ -181,7 +180,7 @@ $ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/fi
 $ ncl plot_ufs_sfcf.ncl
 ```
 
-The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.0.0`. Your results may look different if you are using a different branch or tag. 
+The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.1.0`. Your results may look different if you are using a different branch or tag. You results will also look different because you are running on a platform different from what we used to generate the plots.
 
 <a href="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png"><img src="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png" alt="2M Air Temperature"></a>
 
