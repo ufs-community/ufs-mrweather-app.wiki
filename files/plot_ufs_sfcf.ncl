@@ -55,6 +55,8 @@ begin
     ifile = dsets(1)+"/sfcf"+timesteps(k)+".nc"
     print("Processing "+dsets(0)+" "+ifile)
 
+    setfileoption("nc","MissingToFillValue",False)
+
     ;--- read file ---
     nc = addfile(ifile, "r")
 
