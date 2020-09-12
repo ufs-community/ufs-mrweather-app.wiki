@@ -182,6 +182,12 @@ $ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/fi
 $ ncl plot_ufs_sfcf.ncl
 ```
 
+A utility typically used to visualize the resulting images in png format is `display`. If it is available on your platform, you can use the command:
+
+```
+display *.png
+```
+
 The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.1.0`. Your results may look different if you are using a different branch or tag. Your results will also look different just because you are running on a platform different from what we used to generate the plots.
 
 <a href="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png"><img src="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png" alt="2M Air Temperature"></a>
