@@ -52,7 +52,7 @@ $ export UFS_INPUT=/scratch1/NCEPDEV/stmp2/CIME_UFS
 
 If you are running on Hera or Cheyenne, you can skip ahead to the **Set Environment Variables** step. For all other platforms, you need to stage the raw initial conditions on disk, typically in a user scratch space, before you can run the experiment.  First, you need to create top-level directory for staging the data for this case.
 
-`mkdir -p $SCRATCH/inputs/ufs_inputdata/201908/20190829`
+`mkdir -p $SCRATCH/inputs/ufs_inputdata/icfiles/201908/20190829`
 
 Next, you need to retrieve the raw initial conditions file from a ftp site and link it to the name expected by the App.
 
