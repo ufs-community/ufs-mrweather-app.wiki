@@ -156,7 +156,7 @@ Now you can run:
 $ ./case.submit
 ```
 
-Your outputs will be in the $SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a successful run, the directory will look like this:
+Your outputs will be in the $UFS_SCRATCH/DORIAN_C96_GFSv15p2/run directory. After a successful run, the directory will look like this:
 
 <a href="https://user-images.githubusercontent.com/3519281/76156251-e45e8180-60b4-11ea-9013-7348a6f64656.png"><img src="https://user-images.githubusercontent.com/3519281/76156251-e45e8180-60b4-11ea-9013-7348a6f64656.png" alt="run directory"></a>
     
@@ -177,7 +177,7 @@ You will need to load NCL first. Here are some examples of how to do this:
 Then get and run the script:
 
 ```
-$ cd $SCRATCH/DORIAN_C96_GFSv15p2/run
+$ cd $UFS_SCRATCH/DORIAN_C96_GFSv15p2/run
 $ wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-mrweather-app/files/plot_ufs_sfcf.ncl
 $ ncl plot_ufs_sfcf.ncl
 ```
