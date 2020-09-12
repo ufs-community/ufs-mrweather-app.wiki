@@ -57,7 +57,7 @@ If you are running on Hera or Cheyenne, you can skip ahead to the **Set Environm
 Next, you need to retrieve the raw initial conditions file from a ftp site and link it to the name expected by the App.
 
 ```
-cd $SCRATCH/inputs/ufs_inputdata/201908/20190829
+cd $SCRATCH/inputs/ufs_inputdata/icfiles/201908/20190829
 wget -c https://ftp.emc.ncep.noaa.gov/EIB/UFS/inputdata/201908/20190829/gfs_4_20190829_0000_000.grb2
 ln -s gfs_4_20190829_0000_000.grb2 atm.input.ic.grb2
 ```
