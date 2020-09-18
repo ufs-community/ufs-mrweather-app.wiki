@@ -9,7 +9,7 @@
 &nbsp;&nbsp;[[4 Run the Test Case|Getting Started#4-run-the-test-case]]<br>
 &nbsp;&nbsp;[[5 Check Your Results|Getting Started#5-check-your-results]]<br>
 
-**[[Graduate Student Test: MR Weather App CCN Experiment]]**
+**[[Graduate Student Test]]**
 
 **[[Developer Information]]**
 * [[Announcements|Developer Information#Announcements]]
