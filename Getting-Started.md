@@ -190,6 +190,8 @@ display *.png
 
 The sample plots are below. They are consistent with the Hurricane Dorian initial conditions and tag `ufs-v1.1.0`. Your results may look different if you are using a different branch or tag. Your results will also look different just because you are running on a platform different from what we used to generate the plots.
 
+Now that you completed this step, you may be interested in trying to change a namelist option and run a second test to check your dexterity and understanding of how results will change. If you are interested in doing that, please visit the [UFS Portal](https://ufscommunity.org/science/gst/) to take our graduate student test which will give you instructions to take that leap, and will also provide important information for our development work
+
 <a href="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png"><img src="https://user-images.githubusercontent.com/3519281/76155526-48c81380-60aa-11ea-85d9-8fc1509a1331.png" alt="2M Air Temperature"></a>
 
 <a href="https://user-images.githubusercontent.com/3519281/76155539-71500d80-60aa-11ea-8cef-e27733c066e2.png"><img src="https://user-images.githubusercontent.com/3519281/76155539-71500d80-60aa-11ea-8cef-e27733c066e2.png" alt="Total Precipitation"></a>
