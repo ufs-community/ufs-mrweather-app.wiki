@@ -39,18 +39,14 @@ $ source $WORK/NCEPLIBS-ufs-v1.1.0/bin/setenv_nceplibs.sh
 
 ### Stage Raw Initial Conditions on Disk and Set Environment Variable to Describe Their Location
 
-If you are on Hera or Cheyenne, there will be an input data directory with the sample data for this experiment all prepared. You need to set an environment variable to indicate this location to the App.
+If you are on a preconfigured platform, there will be an input data directory with the sample data for this experiment all prepared. You need to set environment variable `UFS_INPUT` to indicate this location to the App. You can find information on the recommended settings for `UFS_INPUT` on the preconfigured platforms in the App User's Guide at https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/quickstart.html#setup-the-environment.
 
-On Cheyenne:
+For example, on Cheyenne, use:
 ```
 $ export UFS_INPUT=$CESMDATAROOT
 ```
-On Hera:
-```
-$ export UFS_INPUT=/scratch1/NCEPDEV/stmp2/CIME_UFS
-```
 
-If you are running on Hera or Cheyenne, you can skip ahead to the **Set Environment Variables** step. For all other platforms, you need to stage the raw initial conditions on disk, typically in a user scratch space, before you can run the experiment.  First, you need to create top-level directory for staging the data for this case.
+If you are running on a preconfigured platform, you can skip ahead to the **Set Environment Variable to Describe Output Location** step. For all other platforms, you need to stage the raw initial conditions on disk, typically in a user scratch space, before you can run the experiment.  First, you need to create top-level directory for staging the data for this case.
 
 `mkdir -p $SCRATCH/inputs/ufs_inputdata/icfiles/201908/20190829`
 
