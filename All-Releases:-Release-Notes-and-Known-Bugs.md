@@ -1,3 +1,16 @@
+## 10/06/2020: Medium-Range Weather Application 1.1.0 
+
+**Tag** ufs-v1.1.0
+
+**Release Notes**
+
+[A release description is provided here.](https://ufscommunity.org/news/medrangeweatherapp_v1p1/)
+
+**Known Bugs**
+
+* None at this time.
+
+
 ## 3/11/2020: Medium-Range Weather Application 1.0 
 
 **Tag** ufs-v1.0.0
@@ -12,7 +25,7 @@
 
 * This release no longer works out-of-the box on the Jet and Hera platforms due to an upgrade of the computational environment. For a work around, see this https://forums.ufscommunity.org/threads/module-files-loading-problem-hera-and-jet.
 
-* The NCEI data server for retrieval of raw initial conditions in GRIB2 format is offline. A solution will be provided with the v1.1.0 release.
+* The NCEI data server for retrieval of raw initial conditions in GRIB2 format is offline. A solution was provided with the v1.1.0 release.
 
 * Also see [Known Bugs for NCEPLIBS and NCEPLIBS-external tag ufs-v1.0.0](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki/All-Releases:-Release-Notes-and-Known-Bugs).
 
