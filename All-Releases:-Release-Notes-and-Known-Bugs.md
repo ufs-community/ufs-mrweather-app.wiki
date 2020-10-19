@@ -8,7 +8,7 @@
 
 **Known Bugs**
 
-* None at this time.
+* Documentation only: In [this chapter](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/cime_overview.html) of the UFS MRW App v1.1.0 release, mentions of directory `SourceMods/src.fv3gfs` should actually be `SourceMods/src.ufsatm`.
 
 
 ## 3/11/2020: Medium-Range Weather Application 1.0 
