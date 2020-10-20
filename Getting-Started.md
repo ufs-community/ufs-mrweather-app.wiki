@@ -1,4 +1,3 @@
-**DRAFT - These instructions are being updated for the v1.1.0 release and will not yet work as is. Check back soon.**
 
 The instructions on this page will enable you to build and run a simulation with initial conditions from August 29, 2019, during Hurricane Dorian. The simulation is configured for a C96 (~100km) resolution and will run for 2 days. The code base includes [the UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki), with pre- and post-processing, running in the Common Infrastructure for Modeling Earth (CIME) workflow.
 
