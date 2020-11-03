@@ -10,7 +10,7 @@
 
 * Documentation only: In [this chapter](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/cime_overview.html) of the UFS MRW App v1.1.0 release, mentions of directory `SourceMods/src.fv3gfs` should actually be `SourceMods/src.ufsatm`.
 
-* Processing NetCDF initial conditions files:  On some systems (cheyenne) additional computational resources will be needed to pre-process the initial conditions files in NetCDF format.  On cheyenne, to ensure sufficient memory for the pre-processing step, add "./xmlchange tasks_per_node 4" before running the case.submit command.  This will use 12 processors across 3 nodes, providing sufficient memory.  If additional tasks are required, edit the file ufs-mrweather-app/src/model/FV3/cime/cime_config/buildnml, and change lines 896-899 to increase the task_count for this pre-processing step. 
+* Processing NetCDF initial conditions files:  On some systems (cheyenne) additional computational resources will be needed to pre-process the initial conditions files in NetCDF format.  On cheyenne, to ensure sufficient memory for the pre-processing step, add `./xmlchange tasks_per_node 4` before running the `case.submit command`.  This will use 12 processors across 3 nodes, providing sufficient memory.  If additional tasks are required, edit the file `ufs-mrweather-app/src/model/FV3/cime/cime_config/buildnml` and change lines 896-899 to increase the task_count for the pre-processing step. 
 
 
 ## 3/11/2020: Medium-Range Weather Application 1.0 
