@@ -12,6 +12,10 @@
 
 * Processing NetCDF initial conditions files:  On some systems (cheyenne) additional computational resources will be needed to pre-process the initial conditions files in NetCDF format.  On cheyenne, to ensure sufficient memory for the pre-processing step, add `./xmlchange tasks_per_node 4` before running the `case.submit command`.  This will use 12 processors across 3 nodes, providing sufficient memory.  If additional tasks are required, edit the file `ufs-mrweather-app/src/model/FV3/cime/cime_config/buildnml` and change lines 896-899 to increase the task_count for the pre-processing step. 
 
+* Output file intervals for the GFSv16beta case are set incorrectly by default, resulting in identical files being written for 3 hourly outputs (i.e. hour 0,1 and 2 are all identical).  To workaround this issue, add this variable to your `user_nl_ufsatm` file in your `CASE `directory prior to running `case.submit`.  See 
+[https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/faq.html#how-do-i-change-a-namelist-option-for-chgres-cube-or-the-model](https://ufs-mrweather-app.readthedocs.io/en/ufs-v1.1.0/faq.html#how-do-i-change-a-namelist-option-for-chgres-cube-or-the-model) for additional info.
+
+ ` fhmaxhf = 240.0`
 
 ## 3/11/2020: Medium-Range Weather Application 1.0 
 
