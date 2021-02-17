@@ -19,6 +19,8 @@
 
 **[[Regression Test Policy for MR Weather App Platforms and Compilers]]**
 
+**[[UFS Weather Model v1.1 User's Guide|https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0]]**
+
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]
