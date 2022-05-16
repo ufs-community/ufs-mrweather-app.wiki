@@ -15,7 +15,7 @@
 * [[Announcements|Developer Information#Announcements]]
 * [[All Releases: Release Notes and Known Bugs]]
 
-**[[Supported Platforms and Compilers for MRW Application]]**
+**[[Supported Platforms and Compilers for MRW App]]**
 
 **[[Supported Platforms and Compilers for UFS Medium-Range Weather App release v1.1]]**
 
